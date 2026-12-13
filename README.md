@@ -1,37 +1,139 @@
-# 纯主观，自行判断。如果有用，望打一个star
-# 收集了各种资源，包括但不限于教材，复习提纲，试卷，软件，选课名单，电子书等。专业培养属经济学院
-## 蓝奏云备份 通用密码 JessBobby  
-![](https://github.com/JessBobby/files-of-SCU/blob/main/111.jpg)  
-### 开学礼包
-[综测与迎新手册](https://scuguyi.lanzout.com/b03jbdh8h?password=JessBobby)  
-[选课资料](https://scuguyi.lanzout.com/b03jbdwla?password=JessBobby)  
-[相关软件推荐](https://scuguyi.lanzout.com/b03jbdhnc?password=JessBobby)  
-[川大风各类型PPT模板](https://scuguyi.lanzout.com/b03jbdx7c?password=JessBobby)  
-[体育理论考试总题库](https://scuguyi.lanzout.com/iR7vJ0b88dta)  
-### 不同课程的相关资料（（半废弃）大部分在期末资料中）  
-[中国特色社会主义政治经济学](https://scuguyi.lanzout.com/b03jbe2ni?password=JessBobby)  
-[线性代数(理工)](https://scuguyi.lanzout.com/b03jbe2kf?password=JessBobby)  
-[微积分1-2](https://scuguyi.lanzout.com/b03jbe2id?password=JessBobby)  
-[概率统计](https://scuguyi.lanzout.com/b03jbe4sf?password=JessBobby)  
-##### [期末资料](https://scuguyi.lanzout.com/b03jbe3cd?password=JessBobby)  该【期末资料】包括  更新2026-12-14 课程资料也包括再此
-* 计算机二级  辅助参考
-* 金融计量学  金融工程实验  金融风险管理  财务报表分析
-* 证券投资学  金融资产定价  金融市场学  金融随机过程
-* 经济法  公司法  合同法  
-* 会计学  微观经济学  中特  财政学
-* 新中国史  近纲  习概 毛概 马原
-* 微积分  线代  运筹学
-* 金融学 宏观经济学 金融经济学
-* 公司金融 国际金融
-* 保险学 金融工程文献导读 投资银行理论与实务
-* 金融工程学 固定收益证券
-* 金融计量学（研究生） 高级公司金融（研究生） 国际金融学（研究生） 期货衍生品交易实务（研究生） 金融理论与政策（研究生）
-##### [电子教材](https://scuguyi.lanzout.com/b03jbe5eh?password=JessBobby) 该【电子教材(部分含习题册)】包括  更新2026-12-14
-* 大学英语读写教程-3  经济法学 概率统计 宏观经济学及习题册
-* 自由选择 门口的野蛮人 转型中的地方政府 国富论上下册
-* 公司金融全英文教材 国际金融 行为金融学 曼昆宏观笔记和习题详解
-* 经济学原理第六版（英文原版） 金融随机分析第一卷、第二卷
-* 资产定价的原理与模型 风险管理与金融机构 固定收益证券第四版
-* 金融市场学 投资银行学理论与案例 投资学 资产定价理论
-* Foundations of International Macroeconomics
-* Open Economy Macroeconomics-usg 国际金融(第五版)-姜波克 国际金融学说史
+# SCU 经济学院 · 学习资料合集
+
+> 纯主观整理，请自行判断取用。如果对你有帮助，欢迎点一个 ⭐ Star。
+
+收集各种学习资源，包括但不限于：教材、复习提纲、期末试卷、软件工具、选课名单、电子书等。
+专业培养方向属**经济学院**。
+
+![封面](https://github.com/JessBobby/files-of-SCU/blob/main/111.jpg)
+
+## 📌 使用说明
+
+| 项目 | 说明 |
+| :--- | :--- |
+| 存储方式 | 蓝奏云（下方链接已内置密码，可直接打开） |
+| 通用密码 | `JessBobby` |
+| 最近更新 | 2026-12-14 |
+| 内容状态 | 「期末资料」与「电子教材」为主要入口，课程分册为半废弃状态 |
+
+## 📑 目录
+
+- [开学礼包](#-开学礼包)
+- [期末资料（含各课程复习资料）](#-期末资料含各课程复习资料)
+- [电子教材](#-电子教材)
+- [课程分册资料（半废弃）](#-课程分册资料半废弃)
+- [说明与致谢](#-说明与致谢)
+
+---
+
+## 🎁 开学礼包
+
+新生入学与日常必备的一套资料。
+
+| 资料 | 内容简介 | 链接 |
+| :--- | :--- | :--- |
+| 综测与迎新手册 | 综测细则、迎新流程 | [下载](https://scuguyi.lanzout.com/b03jbdh8h?password=JessBobby) |
+| 选课资料 | 选课经验、课程名单 | [下载](https://scuguyi.lanzout.com/b03jbdwla?password=JessBobby) |
+| 相关软件推荐 | 学习与办公软件清单 | [下载](https://scuguyi.lanzout.com/b03jbdhnc?password=JessBobby) |
+| 川大风 PPT 模板 | 各类汇报、答辩模板 | [下载](https://scuguyi.lanzout.com/b03jbdx7c?password=JessBobby) |
+| 体育理论考试题库 | 体育理论总题库 | [下载](https://scuguyi.lanzout.com/iR7vJ0b88dta) |
+
+---
+
+## 📖 期末资料（含各课程复习资料）
+
+> **👉 [点此进入期末资料合集](https://scuguyi.lanzout.com/b03jbe3cd?password=JessBobby)**
+> 更新于 2026-12-14 · 各课程的资料均已收在此合集内
+
+### 金融类专业课程
+
+证券投资学 · 金融资产定价 · 金融市场学 · 金融随机过程 · 金融计量学 · 金融工程学 · 金融工程实验 · 金融风险管理 · 财务报表分析 · 固定收益证券 · 投资银行理论与实务 · 金融工程文献导读 · 保险学 · 金融学 · 金融经济学 · 公司金融 · 国际金融
+
+### 经济学与会计基础
+
+微观经济学 · 宏观经济学 · 财政学 · 会计学
+
+### 法学类
+
+经济法 · 公司法 · 合同法
+
+### 思政与历史类
+
+中特 · 习概 · 毛概 · 马原 · 新中国史 · 近纲
+
+### 数学与工具类
+
+微积分 · 线代 · 运筹学 · 计算机二级（辅助参考）
+
+### 研究生课程
+
+金融计量学 · 高级公司金融 · 国际金融学 · 期货衍生品交易实务 · 金融理论与政策
+
+---
+
+## 📕 电子教材
+
+> **👉 [点此进入电子教材合集](https://scuguyi.lanzout.com/b03jbe5eh?password=JessBobby)**
+> 更新于 2026-12-14 · 部分教材含配套习题册
+
+### 课程教材与教辅
+
+| 教材 | 备注 |
+| :--- | :--- |
+| 大学英语读写教程 3 | — |
+| 经济法学 | — |
+| 概率统计 | — |
+| 宏观经济学及习题册 | 含习题册 |
+| 曼昆《宏观经济学》笔记与习题详解 | 教辅 |
+| 金融市场学 | — |
+| 投资学 | — |
+| 固定收益证券（第四版） | — |
+| 风险管理与金融机构 | — |
+| 资产定价的原理与模型 | — |
+| 资产定价理论 | — |
+| 投资银行学理论与案例 | — |
+| 国际金融 | — |
+| 国际金融（第五版）· 姜波克 | — |
+| 行为金融学 | — |
+| 公司金融（全英文教材） | 英文版 |
+
+### 经济学经典与拓展阅读
+
+| 书名 | 作者 / 说明 |
+| :--- | :--- |
+| 国富论（上、下册） | 亚当·斯密 |
+| 自由选择 | 米尔顿·弗里德曼 |
+| 门口的野蛮人 | 杠杆收购纪实 |
+| 转型中的地方政府 | 周黎安 |
+
+### 英文原版与进阶
+
+| 书名 | 说明 |
+| :--- | :--- |
+| 经济学原理（第六版） | 英文原版 |
+| 金融随机分析（第一卷、第二卷） | 研究生层次 |
+| Foundations of International Macroeconomics | 英文原版 |
+| Open Economy Macroeconomics-usg | 英文原版 |
+| 国际金融学说史 | 理论史 |
+
+---
+
+## 🗂 课程分册资料（半废弃）
+
+按课程单独分册的旧链接。**大部分内容已并入上方「期末资料」**，此处仅作备用。
+
+| 课程 | 链接 |
+| :--- | :--- |
+| 中国特色社会主义政治经济学 | [下载](https://scuguyi.lanzout.com/b03jbe2ni?password=JessBobby) |
+| 线性代数（理工） | [下载](https://scuguyi.lanzout.com/b03jbe2kf?password=JessBobby) |
+| 微积分 1-2 | [下载](https://scuguyi.lanzout.com/b03jbe2id?password=JessBobby) |
+| 概率统计 | [下载](https://scuguyi.lanzout.com/b03jbe4sf?password=JessBobby) |
+
+---
+
+## 📢 说明与致谢
+
+- 所有资料均为个人收集整理，仅供学习交流，**请勿用于商业用途**。
+- 资料版权归原作者与出版社所有，如有侵权请联系删除。
+- 内容难免有缺漏或过时之处，欢迎提交 Issue / PR 补充。
+- 如果这个仓库帮到了你，点个 **Star** 就是最好的支持 ⭐
