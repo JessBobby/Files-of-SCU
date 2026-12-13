@@ -13,7 +13,7 @@
 [线性代数(理工)](https://scuguyi.lanzout.com/b03jbe2kf?password=JessBobby)  
 [微积分1-2](https://scuguyi.lanzout.com/b03jbe2id?password=JessBobby)  
 [概率统计](https://scuguyi.lanzout.com/b03jbe4sf?password=JessBobby)  
-##### [期末资料](https://scuguyi.lanzout.com/b03jbe3cd?password=JessBobby)  该【期末资料】包括  更新2025-5-24 课程资料也包括再此
+##### [期末资料](https://scuguyi.lanzout.com/b03jbe3cd?password=JessBobby)  该【期末资料】包括  更新2026-12-14 课程资料也包括再此
 * 计算机二级  辅助参考
 * 金融计量学  金融工程实验  金融风险管理  财务报表分析
 * 证券投资学  金融资产定价  金融市场学  金融随机过程
@@ -25,19 +25,13 @@
 * 公司金融 国际金融
 * 保险学 金融工程文献导读 投资银行理论与实务
 * 金融工程学 固定收益证券
-* 金融计量学（研究生） 
-##### [电子教材](https://scuguyi.lanzout.com/b03jbe5eh?password=JessBobby) 该【电子教材(部分含习题册)】包括  更新2024-1-12
-* 大学英语读写教程-3  
+* 金融计量学（研究生） 高级公司金融（研究生） 国际金融学（研究生） 期货衍生品交易实务（研究生） 金融理论与政策（研究生）
+##### [电子教材](https://scuguyi.lanzout.com/b03jbe5eh?password=JessBobby) 该【电子教材(部分含习题册)】包括  更新2026-12-14
+* 大学英语读写教程-3  经济法学 概率统计 宏观经济学及习题册
 * 自由选择 门口的野蛮人 转型中的地方政府 国富论上下册
-* 经济法学  
-* 概率统计  
-* 宏观经济学及习题册
-* 公司金融全英文教材 国际金融
-* 经济学原理第六版 英文原版
-* 行为金融学 曼昆宏观笔记和习题详解
-* 资产定价的原理与模型
-* 风险管理与金融机构
-* 固定收益证券第四版
-* 金融市场学 投资银行学理论与案例
-* 金融随机分析第一卷 第二卷
-* 投资学 资产定价理论
+* 公司金融全英文教材 国际金融 行为金融学 曼昆宏观笔记和习题详解
+* 经济学原理第六版（英文原版） 金融随机分析第一卷、第二卷
+* 资产定价的原理与模型 风险管理与金融机构 固定收益证券第四版
+* 金融市场学 投资银行学理论与案例 投资学 资产定价理论
+* Foundations of International Macroeconomics
+* Open Economy Macroeconomics-usg 国际金融(第五版)-姜波克 国际金融学说史
